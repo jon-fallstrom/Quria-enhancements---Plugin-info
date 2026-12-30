@@ -31,7 +31,7 @@
         <article class="document">
             <p class="eyebrow">Public policy</p>
             <h1>Privacy Policy</h1>
-            <p class="meta">Effective date and last updated: August 31, 2026</p>
+            <p class="meta">Effective date and last updated: December 30, 2026</p>
 
             <div class="notice">
                 <strong>Summary:</strong> Quria Enhancements processes Quria page information locally in Microsoft Edge.
@@ -93,7 +93,7 @@
                 </p>
                 <p>
                     The Extension does not copy patron or circulation records into extension storage. Configuration values that
-                    the user explicitly chooses from Quria, such as favorite school names and facet labels, are the limited
+                    the user explicitly chooses from Quria, such as favorite school names, facet labels, and search-organization names, are the limited
                     exceptions described under “Local storage” below; they do not include patron or circulation record values.
                 </p>
 
@@ -115,6 +115,14 @@
                     </li>
                     <li>Favorite school names, grouped under the corresponding Quria tenant hostname.</li>
                     <li>Locked facet labels and named facet favorites, grouped under the corresponding Quria tenant hostname.</li>
+                    <li>
+                        The default library or organization and up to six shortcuts that the user has chosen for limiting searches,
+                        grouped under the corresponding Quria tenant hostname. The searches themselves are not stored.
+                    </li>
+                    <li>
+                        Start page layout choices: which cards are hidden, which search fields and shortcuts are shown, and
+                        how they are displayed.
+                    </li>
                     <li>
                         Identifiers for the add-patron fields that the user has chosen to highlight; these identify field types
                         and do not contain the values entered in those fields.
@@ -170,7 +178,7 @@
             <section aria-labelledby="permissions">
                 <h2 id="permissions">5. Microsoft Edge permissions</h2>
                 <ul>
-                    <li><strong>Storage:</strong> saves the local preferences, reminders, configuration, and favorite schools described above.</li>
+                    <li><strong>Storage:</strong> saves the local preferences, reminders, configuration, and other choices described under “Local storage” above.</li>
                     <li><strong>Access to <code>https://*.quria.axiell.com/*</code>:</strong> allows the Extension to provide its features only on Axiell Quria tenant pages.</li>
                 </ul>
                 <p>The Extension does not request access to unrelated websites.</p>
@@ -181,13 +189,15 @@
                 <p>
                     Locally stored preferences remain in the Microsoft Edge profile until the user changes them, uses the Extension's
                     “Clear all data” control, clears extension data through Microsoft Edge, or removes the Extension. Users can disable
-                    the Extension without deleting their preferences. Resetting settings retains favorite schools but removes the
-                    other choices listed above; “Clear all data” removes all locally stored extension preferences and configuration.
+                    the Extension without deleting their preferences. “Clear all data” removes all locally stored extension preferences
+                    and configuration, including favorite schools, and turns the Extension off until the user accepts the privacy
+                    notice again.
                 </p>
                 <p>
                     Users can review and change their feature choices, reminders, and configuration on the Extension's Settings page.
                     The data overview in the Extension's Quria menu summarizes locally saved reminders, favorite schools, highlighted
-                    patron fields, and facet choices. The Extension does not provide the developers with access to this local data.
+                    patron fields, facet choices, search-organization choices, and whether the start page layout and pick-list
+                    desk rules have been customized. The Extension does not provide the developers with access to this local data.
                 </p>
             </section>
 
