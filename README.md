@@ -29,7 +29,7 @@ Then open <http://localhost:8000/>. No dependency installation or build step is 
 
 The policy must be reviewed whenever the extension changes its permissions, host access, storage, network behavior, clipboard behavior, or handling of Quria page content. The public description and the disclosures submitted in Microsoft Partner Center must remain consistent with the extension's actual behavior.
 
-As of August 31, 2026, the policy was checked against the extension's Manifest V3 configuration and implementation. The extension requests the `storage` permission and access to `https://*.quria.axiell.com/*`; it processes Quria content locally and does not contain developer analytics, advertising, tracking, remotely hosted code, or a developer-operated backend.
+As of December 30, 2026, the policy was checked against the extension's Manifest V3 configuration and implementation. The extension requests the `storage` permission and access to `https://*.quria.axiell.com/*`; it processes Quria content locally and does not contain developer analytics, advertising, tracking, remotely hosted code, or a developer-operated backend.
 
 ## Publishing with GitHub Pages
 
